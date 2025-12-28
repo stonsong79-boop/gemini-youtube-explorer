@@ -1,0 +1,5 @@
+{
+  "name": "Gemini YouTube Explorer",
+  "description": "An advanced YouTube search and analysis tool that uses Gemini AI to curate and summarize search results based on specific user criteria and keywords.",
+  "requestFramePermissions": []
+}
